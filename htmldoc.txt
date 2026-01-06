@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animal Quiz</title>
+    <link rel="stylesheet" href="styleanimalquiz.css">
+</head>
+
+<body>
+    <div class="quiz-container">
+        <header>
+            <h1>Animal Quiz</h1>
+        </header>
+
+        <div id="question-container">
+            <h2 id="button">Question text will appear here</h2>
+
+            <div id="answer-buttons" class="btn-grid">
+                <!-- Answer buttons will be generated here -->
+            </div>
+      
+                      
+
+            <button id="next-btn" class="hide">Next</button>
+
+            <section id="result-container" class="hide">
+                <h2>Your Score: <span id="score"></span></h2>
+                <button id="restart-btn">Restart Quiz</button>
+            </section>
+            
+
+        </div>
+
+    </div>
+        <script src="animalquiz.js"></script>
+
+</body>
+
+</html>
