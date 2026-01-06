@@ -86,3 +86,11 @@ h1{
     background-color: #f44336 !important;
     color: white !important;
 }
+
+.language-switcher {
+
+    position: static;
+    top: 20px;
+    right: 20px;
+    
+}
